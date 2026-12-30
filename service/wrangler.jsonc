@@ -1,0 +1,7 @@
+{
+  "name": "farfara",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "keep_vars": true,
+  "observability": {"enabled": false}
+}
